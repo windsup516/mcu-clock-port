@@ -1,0 +1,4 @@
+interface:
+  display_name: "单片机计时逻辑迁移"
+  short_description: "提取旧工程的计时约定并回放，核对换时基、定时器回卷和复位后的输出"
+  default_prompt: "请使用 $mcu-clock-port，提取旧工程中的一个计时功能，移植到新工程，用相同的输入记录核对事件时间。"
